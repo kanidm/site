@@ -31,7 +31,7 @@ If you want to host your own authentication service, then Kanidm is for you!
 If you want to read more about what Kanidm can do, you should
 [read our documentation](https://kanidm.github.io/kanidm/stable/).
 
-A quick [getting start guide](https://kanidm.github.io/kanidm/stable/evaluation_quickstart.html) is available.
+A quick [getting started guide](https://kanidm.github.io/kanidm/stable/evaluation_quickstart.html) is available.
 
 We also have a set of [support guidelines](https://kanidm.github.io/kanidm/master/support.html) for what the project
 team will support.
@@ -40,7 +40,7 @@ team will support.
 
 All interactions with the project are covered by our [code of conduct](/code-of-conduct/).
 
-When we develop features we follow our projects guidelines on
+When we develop features we follow our project's guidelines on
 [rights and ethics](https://kanidm.github.io/kanidm/master/developers/developer_ethics.html).
 
 ## Getting in Contact
