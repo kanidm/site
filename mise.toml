@@ -17,3 +17,6 @@ depends = ["codespell", "deno-fmt", "zola-check"]
 
 [tasks.build]
 run = "zola build"
+
+[tasks.serve]
+run = "zola serve"
